@@ -2,4 +2,7 @@
 
 ~/.config:    app settings and preferences (like /etc)
 ~/.local:     personal data
-  /share
+    /share:     Saves game progress, email databases, downloaded fonts, and application resources. (Architecture-Independent Data)
+        /flatpak: Per user flatpak
+    /bin:       personal scripts or AppImages that only you can run
+~/.cache:     temporary, non-essential data to make apps load faster
