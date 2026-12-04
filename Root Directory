@@ -1,7 +1,7 @@
 Real Directories ----------------------------------------
 /boot:      holds the essential files computer needs to start up and load the operating system before normal system services begin
 /etc:       system configuration
-/sysroot:   root of physcial hard drive (the root before finishing boot before / take over)
+/sysroot:   root of physcial hard drive (the root before finishing boot and / take over)
 /usr:       the Core OS (Unix System Resources)
 /var:       where changing data is stored (Variable data)
     /home
