@@ -3,6 +3,10 @@ Real Directories ----------------------------------------
 /etc:       system configuration
 /sysroot:   root of physcial hard drive (the root before finishing boot and / take over)
 /usr:       the Core OS (Unix System Resources)
+    /bin:       stores basic commands like ls
+    /sbin:      stores admin commands
+    /lib:       code libraries that make programs run
+    /lib64:     64bit version of lib
 /var:       where changing data is stored (Variable data)
     /home
     /lib
