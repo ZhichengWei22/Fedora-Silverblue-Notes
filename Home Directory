@@ -1,10 +1,20 @@
-~/
+~/.
 
+Normal Home Directories ----------------------------------------------------
 ~/.config:      app settings and preferences (like /etc)
 ~/.local:       personal data
     /share:         saved game progress, email databases, downloaded fonts, and application resources. (Architecture-Independent Data)
-        /flatpak:       Per user flatpak
+        /flatpak:       per user flatpak
     /bin:           scripts or AppImages that only you can run
 ~/.cache:       temporary, non-essential data to make apps load faster
+
+
+Silverblue Special Directories ---------------------------------------------
 ~/.var:         flatpak per-user data
     /app:           Flatpak app settings, data, and cache
+
+
+Leftover Directories -------------------------------------------------------
+Ex: 
+~/.mozilla
+~/.steam
