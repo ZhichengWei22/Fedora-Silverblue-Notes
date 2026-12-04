@@ -11,7 +11,7 @@ Normal Home Directories ----------------------------------------------------
 
 Silverblue Special Directories ---------------------------------------------
 ~/.var:         flatpak per-user data
-    /app:           Flatpak app settings, data, and cache
+    /app:           flatpak app settings, data, and cache
 
 
 Leftover Directories -------------------------------------------------------
