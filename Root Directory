@@ -1,0 +1,21 @@
+Real Directories ----------------------------------------
+/boot:      holds the essential files computer needs to start up and load the operating system before normal system services begin
+/etc:       system configuration
+/sysroot:   root of physcial hard drive (the root before finishing boot before / take over)
+/usr:       the Core OS (Unix System Resources)
+/var:       where changing data is stored (Variable data)
+    /home
+    /lib
+        /flatpak
+    /opt
+    /log
+    /cache
+
+
+Temp Directories ----------------------------------------
+/dev:       devices (harddrive, mouse, webcam)
+/proc:      processes
+/run:       temporary data while system is running (Runtime)
+/sys:       similar to dev but for interacting with kernal internal
+/tmp:       temporary
+
