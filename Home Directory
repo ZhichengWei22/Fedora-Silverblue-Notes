@@ -5,4 +5,6 @@
     /share:     Saves game progress, email databases, downloaded fonts, and application resources. (Architecture-Independent Data)
         /flatpak: Per user flatpak
     /bin:       personal scripts or AppImages that only you can run
-~/.cache:     temporary, non-essential data to make apps load faster
+~/.cache:       temporary, non-essential data to make apps load faster
+~/.var
+    /app: Flatpak app settings, data, and cache
